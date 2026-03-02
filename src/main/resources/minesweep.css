@@ -1,0 +1,32 @@
+.root {
+    -fx-alignment: top-center;
+    -fx-spacing: 6px;
+    -fx-vgap: 6px;
+    -fx-background-color: green;
+}
+
+.interface {
+    -fx-font-size: 20px;
+    -fx-font-family: sans-serif;
+    -fx-alignment:center;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-border-radius: 20px;
+    -fx-padding: 10px
+ }
+
+.easy {
+    -fx-background-color: lime;
+}
+
+.medium {
+    -fx-background-color: yellow;
+}
+
+.hard {
+    -fx-background-color: red;
+}
+
+.grids {
+    -fx-alignment: center;
+}
